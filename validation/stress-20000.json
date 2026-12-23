@@ -1,0 +1,18 @@
+{
+  "mode": "rules-only; repeated synthetic templates with unique IDs",
+  "count": 20000,
+  "total_ms": 3248,
+  "peak_rss_mib": 488,
+  "hardware": {
+    "total": 7.69,
+    "free": 2.35,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "groups": 3334,
+  "checked": 20000,
+  "bytes": 10953120
+}

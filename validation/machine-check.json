@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "tickets": 24,
+  "raw": {
+    "priority": 18,
+    "category": 13
+  },
+  "reference": {
+    "priority": 18,
+    "category": 13
+  },
+  "final": {
+    "priority": 24,
+    "category": 24,
+    "review": 19
+  },
+  "failures": [],
+  "warnings": [],
+  "hardware": {
+    "total": 7.69,
+    "free": 2.37,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "config": {
+    "profile": "light",
+    "device": "cpu",
+    "threads": 3,
+    "batch": 6,
+    "ctx": 2048,
+    "micro": 64,
+    "timeout": 480,
+    "jobs": 1,
+    "reduced": false
+  },
+  "groups": 4,
+  "inference_ms": 60960,
+  "wall_ms": 73228,
+  "requested_device_by_batch": [
+    "cpu",
+    "cpu",
+    "cpu",
+    "cpu"
+  ],
+  "run_id": "d58177ff964b77739abe2a1a40f7863c792a223e7cd25bd99cedc6aab0672fdd",
+  "source_sha256": "ee8a64d1091e346899bb18af5634b9543548c8dce6d403603e1d21b1b6702006"
+}

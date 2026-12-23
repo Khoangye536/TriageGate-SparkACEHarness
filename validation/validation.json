@@ -1,0 +1,395 @@
+{
+  "labels": [
+    {
+      "priority": "P1",
+      "category": "outage"
+    },
+    {
+      "priority": "P2",
+      "category": "outage"
+    },
+    {
+      "priority": "P3",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P3",
+      "category": "billing"
+    },
+    {
+      "priority": "P1",
+      "category": "bug"
+    },
+    {
+      "priority": "P2",
+      "category": "how-to"
+    },
+    {
+      "priority": "P3",
+      "category": "account-admin"
+    },
+    {
+      "priority": "P3",
+      "category": "bug"
+    },
+    {
+      "priority": "P2",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P2",
+      "category": "outage"
+    },
+    {
+      "priority": "P1",
+      "category": "outage"
+    },
+    {
+      "priority": "P2",
+      "category": "outage"
+    },
+    {
+      "priority": "P3",
+      "category": "incomplete"
+    },
+    {
+      "priority": "P2",
+      "category": "auth-security"
+    }
+  ],
+  "records": [
+    {
+      "key": "4e7e5aa14d77128094aebc8043653e4e15e8c8fd6cfd449d2aa0617042885bfb",
+      "count": 6,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "outage"
+        },
+        {
+          "priority": "P2",
+          "category": "outage"
+        },
+        {
+          "priority": "P3",
+          "category": "auth-security"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        },
+        {
+          "priority": "P3",
+          "category": "billing"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 18166,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "1A\n2A\n3C\n3H\n3H\n3B [end of text]\n\n\n",
+        "ms": 18166,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "44",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "6da4faaa011c69b6029bea1d82b7de9c12a2e315e93eeb58cb0354214ad2c78b",
+        "log_sha256": "e13f3f79e51fee2db91937af4a08d26946cc62bfbec481e14209a64dcbd4aa15",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "a4ee3eb1a6d28960d701a578eefe50b2b4823e518062166917fe2d0cbbeb2db5",
+      "count": 6,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "bug"
+        },
+        {
+          "priority": "P2",
+          "category": "how-to"
+        },
+        {
+          "priority": "P3",
+          "category": "account-admin"
+        },
+        {
+          "priority": "P3",
+          "category": "bug"
+        },
+        {
+          "priority": "P2",
+          "category": "auth-security"
+        },
+        {
+          "priority": "P2",
+          "category": "outage"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 14846,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "1D\n2F\n3E\n3D\n2C\n2A [end of text]\n\n\n",
+        "ms": 14846,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "44",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "e3dc5ddcec6bbfeeb87ba88bcb910170899c19b41f4aaa4f1bee52ca9e413a25",
+        "log_sha256": "1dc46072d2294cd6483d023077fe4d989e3135ef239929fb70744535354516b3",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "f51c6773e5e6ee5e8ffd4c3eb773a64a33d06482e8cd82b4d8d52f62c59953b4",
+      "count": 4,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "outage"
+        },
+        {
+          "priority": "P2",
+          "category": "outage"
+        },
+        {
+          "priority": "P3",
+          "category": "incomplete"
+        },
+        {
+          "priority": "P2",
+          "category": "auth-security"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 11525,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "1A\n2A\n3I\n2C [end of text]\n\n\n",
+        "ms": 11525,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "32",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "3ec9e8871156cbc1bc88275f96ba37bbf0f0c43c1dfaed0ac7538f458363bd0a",
+        "log_sha256": "5c96359dd236c3d66347112bd022adad9b3f0d8ca046745f08def056dcc5b6b1",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "identity": {
+    "modelSha": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+    "exeSha": "3bea3a2ed9a75a57daeb5148886d4811fe62d45f4d12d851750e0a0fcfcc995d",
+    "implSha": "b10e3ca0050fa1b18ba0d8f5f4710c85af2aa19563c1fa562353d39fd71f54b7",
+    "bridge": "f86116e832e9bf931a5fab406d6d63014ce8f61147c62e8bd2200c1b2c7a3d35",
+    "harness": {
+      "module": "StructuredSkillExecutor",
+      "version": "0.1.0",
+      "commit": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+      "sha256": "7cd93d885c53af6067398c67f0dc261812f38466d583b89a21add9cee980b12c"
+    }
+  },
+  "hw": {
+    "total": 7.69,
+    "free": 2.2,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "cfg": {
+    "profile": "light",
+    "device": "cpu",
+    "threads": 3,
+    "batch": 6,
+    "ctx": 2048,
+    "micro": 64,
+    "timeout": 480,
+    "jobs": 1,
+    "reduced": false
+  },
+  "reason": null
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "ticket_id": "EXT-610",
+    "subject": "Payment card",
+    "description": "The same transaction appears twice on our statement. Please investigate.",
+    "account_tier": "Pro",
+    "customer_email": "sample0@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-617",
+    "subject": "KHẨN",
+    "description": "Trang thanh toán của công ty ngừng hoạt động, mọi giao dịch đều thất bại.",
+    "account_tier": "Pro",
+    "customer_email": "sample1@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-624",
+    "subject": "Xin tư vấn",
+    "description": "Làm sao đổi ngôn ngữ hiển thị sang tiếng Việt?",
+    "account_tier": "Pro",
+    "customer_email": "sample2@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-631",
+    "subject": "Returns",
+    "description": "Tôi cần hoàn phí đơn hàng, hóa đơn đã đính kèm.",
+    "account_tier": "Pro",
+    "customer_email": "sample3@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-638",
+    "subject": "Logo",
+    "description": "Can we choose a custom logo for the dashboard? It is a feature request.",
+    "account_tier": "Pro",
+    "customer_email": "sample4@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-645",
+    "subject": "Exports",
+    "description": "The app crashes each time I open a large attachment.",
+    "account_tier": "Pro",
+    "customer_email": "sample5@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-652",
+    "subject": "Routine request",
+    "description": "One of our employees left. Remove their subscription seats this month.",
+    "account_tier": "Pro",
+    "customer_email": "sample6@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-659",
+    "subject": "Privacy",
+    "description": "Can you share the latest GDPR compliance pack?",
+    "account_tier": "Pro",
+    "customer_email": "sample7@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-666",
+    "subject": "New employees",
+    "description": "How can we invite a guest without giving admin rights?",
+    "account_tier": "Pro",
+    "customer_email": "sample8@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-673",
+    "subject": "Export report",
+    "description": "How do I schedule a report every Monday?",
+    "account_tier": "Pro",
+    "customer_email": "sample9@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-680",
+    "subject": "Không vội",
+    "description": "Phát hiện rò rỉ dữ liệu khách hàng từ tài khoản của nhóm.",
+    "account_tier": "Pro",
+    "customer_email": "sample10@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-687",
+    "subject": "Help",
+    "description": "",
+    "account_tier": "Pro",
+    "customer_email": "",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-694",
+    "subject": "Access",
+    "description": "Users cannot reset their password after changing devices.",
+    "account_tier": "Pro",
+    "customer_email": "sample12@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-701",
+    "subject": "URGENT ASAP",
+    "description": "This is purely cosmetic. I would like a bigger font.",
+    "account_tier": "Pro",
+    "customer_email": "sample13@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-708",
+    "subject": "App issue",
+    "description": "We experience a timeout only on large uploads. Smaller ones work.",
+    "account_tier": "Pro",
+    "customer_email": "sample14@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-715",
+    "subject": "Double payment",
+    "description": "We were charged twice yesterday. Please check the payment.",
+    "account_tier": "Pro",
+    "customer_email": "sample15@trial.example",
+    "order_id": "CK-749"
+  },
+  {
+    "ticket_id": "EXT-722",
+    "subject": "Bảng điều khiển",
+    "description": "Tôi muốn đề xuất thêm tính năng sắp xếp theo thời gian.",
+    "account_tier": "Pro",
+    "customer_email": "sample16@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-729",
+    "subject": "No rush",
+    "description": "Our warehouse service is down and no one can ship orders.",
+    "account_tier": "Pro",
+    "customer_email": "sample17@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-736",
+    "subject": "Admin access",
+    "description": "Please update the billing contact next week.",
+    "account_tier": "Pro",
+    "customer_email": "sample18@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-743",
+    "subject": "FYI",
+    "description": "There is no outage. How can I see uptime reports?",
+    "account_tier": "Pro",
+    "customer_email": "sample19@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-750",
+    "subject": "Authentication",
+    "description": "SSO redirects to a blank page. Please help us diagnose.",
+    "account_tier": "Pro",
+    "customer_email": "sample20@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-757",
+    "subject": "Sự cố",
+    "description": "Tải báo cáo bị lỗi khi dùng trình duyệt trên điện thoại.",
+    "account_tier": "Pro",
+    "customer_email": "sample21@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-764",
+    "subject": "Tài liệu",
+    "description": "Cho tôi xin báo cáo kiểm toán gần nhất.",
+    "account_tier": "Pro",
+    "customer_email": "sample22@trial.example",
+    "order_id": null
+  },
+  {
+    "ticket_id": "EXT-771",
+    "subject": "Office setup",
+    "description": "Which menu lets me set the default time zone?",
+    "account_tier": "Pro",
+    "customer_email": "sample23@trial.example",
+    "order_id": null
+  }
+]

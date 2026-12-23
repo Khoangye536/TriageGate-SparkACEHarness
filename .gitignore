@@ -1,0 +1,13 @@
+# Runtime binaries, local models, and user run artifacts (never commit)
+*.gguf
+*.zip
+runtime/
+runs/
+state/
+job-*/
+.working-*/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

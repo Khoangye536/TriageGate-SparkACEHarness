@@ -1,0 +1,5 @@
+﻿ticket_id,subject,description,customer_email,account_tier,order_id
+VD-001,Không vội,"Cổng đặt hàng ngừng hoạt động, toàn bộ cửa hàng bị ảnh hưởng.",hotro@cuahang.example,Team,
+VD-002,Thanh toán,Tôi bị trừ tiền hai lần.,thu@congty.example,Standard,
+VD-003,Hỏi về cài đặt,Làm sao đổi múi giờ?,anh@vanphong.example,Standard,
+VD-004,Thiếu thông tin,,,,

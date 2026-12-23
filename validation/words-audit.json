@@ -1,0 +1,503 @@
+{
+  "labels": [
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P3",
+      "category": "how-to"
+    },
+    {
+      "priority": "P1",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P3",
+      "category": "incomplete"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P1",
+      "category": "outage"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P3",
+      "category": "how-to"
+    },
+    {
+      "priority": "P1",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P3",
+      "category": "how-to"
+    },
+    {
+      "priority": "P2",
+      "category": "account-admin"
+    },
+    {
+      "priority": "P2",
+      "category": "bug"
+    },
+    {
+      "priority": "P3",
+      "category": "compliance"
+    },
+    {
+      "priority": "P3",
+      "category": "compliance"
+    }
+  ],
+  "records": [
+    {
+      "key": "2879082ff0ce775b5b1c0b8d5966f7e56c2aef2af9a28052854a83db65539d57",
+      "count": 6,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P2",
+          "category": "compliance"
+        },
+        {
+          "priority": "P3",
+          "category": "how-to"
+        },
+        {
+          "priority": "P1",
+          "category": "auth-security"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        },
+        {
+          "priority": "P2",
+          "category": "compliance"
+        },
+        {
+          "priority": "P3",
+          "category": "incomplete"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 18545,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "compliance P2\nhow-to P3\nauth-security P1\nfeature-request P3\ncompliance P2\nincomplete P3 [end of text]\n\n\n",
+        "ms": 18545,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "44",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "68439ee710c65d417e03e04767aabfd2bde6d09bf0a8418b583f2d04194902cf",
+        "log_sha256": "0185bf7f47b1ade407385af2ee40c2baa17df1f6cbeba3ffcc6199471a9bfbdf",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "97b2a6defb86fdd17602b737d451e24e83a5f99fc5a5073cc365d5cc6286d86b",
+      "count": 6,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P1",
+          "category": "outage"
+        },
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P2",
+          "category": "compliance"
+        },
+        {
+          "priority": "P1",
+          "category": "billing"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 16053,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "billing P1\noutage P1\nbilling P1\nbilling P1\ncompliance P2\nbilling P1 [end of text]\n\n\n",
+        "ms": 16053,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "44",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "844b11794f0a0ee647117350ce8378b04ae5244217f4fb8d1127c79678b39af4",
+        "log_sha256": "ca3f89e6295fd8c241c93e0c1f4698904b055e2a44ac326e64e2d9e4d94fead5",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "e6f4e69d83bf7b7c08166b3b02152c0915518a902f84f602acc7b62eb8a3f519",
+      "count": 6,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P2",
+          "category": "compliance"
+        },
+        {
+          "priority": "P3",
+          "category": "how-to"
+        },
+        {
+          "priority": "P1",
+          "category": "auth-security"
+        },
+        {
+          "priority": "P3",
+          "category": "how-to"
+        },
+        {
+          "priority": "P2",
+          "category": "account-admin"
+        },
+        {
+          "priority": "P2",
+          "category": "bug"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 16108,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "compliance P2\nhow-to P3\nauth-security P1\nhow-to P3\naccount-admin P2\nbug P2 [end of text]\n\n\n",
+        "ms": 16108,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "44",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "77add8437aa88b4cdb3d70b09835792df35c03c5a0780f561ad7f03d71bf840c",
+        "log_sha256": "70979782edbd08f4ba0652fc6337b2e549896b558ed23923e28511ccea9375ae",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "555f1180286a6864665ec0f217dc3f6631281c7c75e0a57ccc0f9c8ead5b379f",
+      "count": 2,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P3",
+          "category": "compliance"
+        },
+        {
+          "priority": "P3",
+          "category": "compliance"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 10134,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "compliance P3\ncompliance P3 [end of text]\n\n\n",
+        "ms": 10134,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "20",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "504c68cf8b987fc353e593a3638bbe0b8085981f40843ea2b837e6fef7cde878",
+        "log_sha256": "b86b41aae60ab5dca933bfe5a1e18a439ff63427fc8da091c5f4da1168dfc6ad",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "identity": {
+    "modelSha": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+    "exeSha": "3bea3a2ed9a75a57daeb5148886d4811fe62d45f4d12d851750e0a0fcfcc995d",
+    "implSha": "b10e3ca0050fa1b18ba0d8f5f4710c85af2aa19563c1fa562353d39fd71f54b7",
+    "bridge": "f86116e832e9bf931a5fab406d6d63014ce8f61147c62e8bd2200c1b2c7a3d35",
+    "harness": {
+      "module": "StructuredSkillExecutor",
+      "version": "0.1.0",
+      "commit": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+      "sha256": "7cd93d885c53af6067398c67f0dc261812f38466d583b89a21add9cee980b12c"
+    }
+  },
+  "hw": {
+    "total": 7.69,
+    "free": 2.28,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "cfg": {
+    "profile": "light",
+    "device": "cpu",
+    "threads": 3,
+    "batch": 6,
+    "ctx": 2048,
+    "micro": 64,
+    "timeout": 480,
+    "jobs": 1,
+    "reduced": false
+  },
+  "reason": null
+}

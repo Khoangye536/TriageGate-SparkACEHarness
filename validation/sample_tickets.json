@@ -1,0 +1,363 @@
+{
+  "labels": [
+    {
+      "priority": "P1",
+      "category": "outage"
+    },
+    {
+      "priority": "P2",
+      "category": "billing"
+    },
+    {
+      "priority": "P3",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P3",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P1",
+      "category": "outage"
+    },
+    {
+      "priority": "P2",
+      "category": "how-to"
+    },
+    {
+      "priority": "P3",
+      "category": "bug"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P2",
+      "category": "auth-security"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    }
+  ],
+  "records": [
+    {
+      "key": "d5da4ac502d7db4db90b94f877ac28cff19149f6b9c7251a16c7b6e411e2e2f5",
+      "count": 4,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "outage"
+        },
+        {
+          "priority": "P2",
+          "category": "billing"
+        },
+        {
+          "priority": "P3",
+          "category": "auth-security"
+        },
+        {
+          "priority": "P3",
+          "category": "auth-security"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 21423,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "1A\n2B\n3C\n3C [end of text]\n\n\n",
+        "ms": 21423,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "32",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "87d55b9e281728e639827ced41d6ae20950ce0bcba05bcefcaf69078d99d7517",
+        "log_sha256": "88900657ac846755d801031d2306639c93fc688b8f0ffcd8d697760a99c84b21",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "2af4268224fc2cd1553b5d0c224116aa1b8670d2ecb9e55d1e96c553cbd59d73",
+      "count": 4,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "outage"
+        },
+        {
+          "priority": "P2",
+          "category": "how-to"
+        },
+        {
+          "priority": "P3",
+          "category": "bug"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 16894,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "1A\n2F\n3D\n3H [end of text]\n\n\n",
+        "ms": 16894,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "32",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "3e2d3547fef2e79aab7b57ba178dbf922eb2764798a4801560284ceda0285806",
+        "log_sha256": "47b615d2e89c6f2cd74e397429e5923075766dd0b3df8444df1ed6a9acca3699",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "c9541abcf791f167e57e5b47b08f455439e6a6b8103f75d7a7d2712b3391f084",
+      "count": 4,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P2",
+          "category": "auth-security"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 18564,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "1B\n2C\n3H\n3H [end of text]\n\n\n",
+        "ms": 18564,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "32",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "44033f05eb8e8d382687bf366b910338d0cef947f0cb07c6ea13ab440f0df435",
+        "log_sha256": "7601e6103aa39b15f34622149091ac68c8702cb37cb97533c33fd2cfa33b7966",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "identity": {
+    "modelSha": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+    "exeSha": "3bea3a2ed9a75a57daeb5148886d4811fe62d45f4d12d851750e0a0fcfcc995d",
+    "implSha": "b10e3ca0050fa1b18ba0d8f5f4710c85af2aa19563c1fa562353d39fd71f54b7",
+    "bridge": "f86116e832e9bf931a5fab406d6d63014ce8f61147c62e8bd2200c1b2c7a3d35",
+    "harness": {
+      "module": "StructuredSkillExecutor",
+      "version": "0.1.0",
+      "commit": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+      "sha256": "7cd93d885c53af6067398c67f0dc261812f38466d583b89a21add9cee980b12c"
+    }
+  },
+  "hw": {
+    "total": 7.69,
+    "free": 2.2,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "cfg": {
+    "profile": "light",
+    "device": "cpu",
+    "threads": 3,
+    "batch": 6,
+    "ctx": 2048,
+    "micro": 64,
+    "timeout": 480,
+    "jobs": 1,
+    "reduced": false
+  },
+  "reason": null
+}

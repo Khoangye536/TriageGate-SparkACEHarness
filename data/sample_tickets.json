@@ -1,0 +1,134 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "created_at": "2026-12-22T08:12:00Z",
+    "channel": "web-portal",
+    "customer_name": "Alex Chen",
+    "customer_email": "alex.chen@northstar-retail.example",
+    "account_tier": "Enterprise",
+    "order_id": null,
+    "subject": "Production checkout webhooks returning HTTP 503 for 35 minutes",
+    "description": "Since 07:35 UTC all POST /v2/webhooks/checkout deliveries to our production endpoint have been failing with HTTP 503 Service Unavailable. Approximately 420 customer orders are stalled in pending state. Status page still shows green."
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "created_at": "2026-12-22T08:25:00Z",
+    "channel": "email",
+    "customer_name": "Priya Nair",
+    "customer_email": "priya.nair@meridian-labs.example",
+    "account_tier": "Enterprise",
+    "order_id": "INV-2026-99201",
+    "subject": "Duplicate $1,200 charge on annual Enterprise seat renewal",
+    "description": "Our corporate card was billed $1,200.00 twice within two minutes for invoice INV-2026-99201. Please reverse the duplicate authorization immediately and confirm our seat count remains 25 active users."
+  },
+  {
+    "ticket_id": "TKT-1003",
+    "created_at": "2026-12-22T08:40:00Z",
+    "channel": "email",
+    "customer_name": "David Morales",
+    "customer_email": "d.morales@finbridge-co.example",
+    "account_tier": "Business",
+    "order_id": null,
+    "subject": "SAML SSO certificate expires in 10 days — rotation instructions needed",
+    "description": "Our IdP admin noticed the SAML 2.0 signing certificate for our workspace expires on 2027-01-01. Could you send the zero-downtime certificate rotation steps and confirm whether dual-certificate staging is supported?"
+  },
+  {
+    "ticket_id": "TKT-1004",
+    "created_at": "2026-12-22T09:05:00Z",
+    "channel": "web-portal",
+    "customer_name": "Hannah Lindqvist",
+    "customer_email": "hannah@nordic-freight.example",
+    "account_tier": "Business",
+    "order_id": null,
+    "subject": "Monthly audit CSV export times out above 50,000 rows",
+    "description": "Whenever we export the December audit log (~54,000 rows) from Reports -> Audit Trail, the spinner runs for 60 seconds and fails with Gateway Timeout (504). Exports under 10,000 rows succeed normally."
+  },
+  {
+    "ticket_id": "TKT-1005",
+    "created_at": "2026-12-22T09:18:00Z",
+    "channel": "email",
+    "customer_name": "Marcus Vance",
+    "customer_email": "mvance@cobalt-design.example",
+    "account_tier": "Pro",
+    "order_id": "SUB-2026-4410",
+    "subject": "Add 4 seats and update billing contact email",
+    "description": "We hired four new contractors starting next Monday. Please add 4 Pro seats to subscription SUB-2026-4410 and change the invoice recipient email from finance-old@cobalt-design.example to ap@cobalt-design.example."
+  },
+  {
+    "ticket_id": "TKT-1006",
+    "created_at": "2026-12-22T09:32:00Z",
+    "channel": "in-app-chat",
+    "customer_name": "Linh Nguyen",
+    "customer_email": "linh.nguyen@verve-studio.example",
+    "account_tier": "Starter",
+    "order_id": null,
+    "subject": "How to route failed build alerts to a specific Slack channel",
+    "description": "We connected our Slack workspace yesterday, but all notifications go to #general. Is there a setting to send only failed build alerts to #eng-alerts while keeping deployment notices in #releases?"
+  },
+  {
+    "ticket_id": "TKT-1007",
+    "created_at": "2026-12-22T09:50:00Z",
+    "channel": "mobile-app",
+    "customer_name": "Mateo Silva",
+    "customer_email": "mateo.silva@andina-logistics.example",
+    "account_tier": "Business",
+    "order_id": null,
+    "subject": "Android 15 push notifications delayed by 5 minutes",
+    "description": "After updating to app version 4.8.2 on Pixel 9 (Android 15), approval push notifications arrive 4 to 6 minutes late unless the app is open in the foreground. iOS devices on our team receive them instantly."
+  },
+  {
+    "ticket_id": "TKT-1008",
+    "created_at": "2026-12-22T10:04:00Z",
+    "channel": "email",
+    "customer_name": "Claire Beaumont",
+    "customer_email": "c.beaumont@atelier-health.example",
+    "account_tier": "Enterprise",
+    "order_id": null,
+    "subject": "Request for latest SOC 2 Type II report for vendor review",
+    "description": "Our security team is conducting our annual Q1 vendor compliance review and needs a copy of your latest SOC 2 Type II attestation report and bridge letter by January 15."
+  },
+  {
+    "ticket_id": "TKT-1009",
+    "created_at": "2026-12-22T10:15:00Z",
+    "channel": "web-form",
+    "customer_name": "Jordan Patel",
+    "customer_email": "",
+    "account_tier": "Pro",
+    "order_id": null,
+    "subject": "Refund needed for my order from last Tuesday",
+    "description": "Hi, I accidentally purchased the wrong add-on bundle last Tuesday and would like a full refund back to my original payment method as soon as possible. Please email me the receipt once processed."
+  },
+  {
+    "ticket_id": "TKT-1010",
+    "created_at": "2026-12-22T10:28:00Z",
+    "channel": "web-form",
+    "customer_name": "Samira Haddad",
+    "customer_email": "samira@kestrel-media.example",
+    "account_tier": "",
+    "order_id": null,
+    "subject": "Cannot access workspace",
+    "description": ""
+  },
+  {
+    "ticket_id": "TKT-1011",
+    "created_at": "2026-12-22T10:42:00Z",
+    "channel": "web-portal",
+    "customer_name": "Tyler Brooks",
+    "customer_email": "tbrooks@pixelcraft-hq.example",
+    "account_tier": "Starter",
+    "order_id": null,
+    "subject": "URGENT ASAP!!! SITE UNUSABLE EMERGENCY!!!",
+    "description": "Hey team, love the app! Could you maybe add a softer midnight-blue shade to the dark mode theme toggle sometime next quarter? Totally not blocking anything, just a cosmetic nice-to-have for our designers."
+  },
+  {
+    "ticket_id": "TKT-1012",
+    "created_at": "2026-12-22T10:55:00Z",
+    "channel": "email",
+    "customer_name": "Elena Rostova",
+    "customer_email": "elena@solaris-commerce.example",
+    "account_tier": "Enterprise",
+    "order_id": "INV-2026-99418",
+    "subject": "Quick billing note whenever you have a moment",
+    "description": "Hi there, no rush at all, just noticed our card was charged $490 twice this morning on invoice INV-2026-99418 and our production workspace for 45 active agents is now locked with 'Payment Hold' so nobody can log in or process customer orders."
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "ticket_id": "AUD-3000",
+    "subject": "Ứng dụng học tập",
+    "description": "Xin hướng dẫn cách chuyển lớp học sang thứ ba.",
+    "customer_email": "ops0@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3023",
+    "subject": "Payment",
+    "description": "The receipt shows two identical debits after I only clicked once.",
+    "customer_email": "ops1@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3046",
+    "subject": "Email login",
+    "description": "Changing the SSO provider broke sign-in for one account.",
+    "customer_email": "ops2@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3069",
+    "subject": "Small favor",
+    "description": "Would you consider a compact mode for the reading pane?",
+    "customer_email": "ops3@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3092",
+    "subject": "Thông báo lỗi",
+    "description": "Gửi ảnh bị lỗi khi đường truyền yếu.",
+    "customer_email": "ops4@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3115",
+    "subject": "No rush at all",
+    "description": "We have a data breach, please escalate to the security team.",
+    "customer_email": "ops5@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3138",
+    "subject": "Add seats",
+    "description": "Please add two seats to the support team.",
+    "customer_email": "ops6@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3161",
+    "subject": "Connection",
+    "description": "Our API is down. No external calls have succeeded in twenty minutes.",
+    "customer_email": "ops7@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3184",
+    "subject": "Invoice query",
+    "description": "I need a refund for this order, my email address has changed.",
+    "customer_email": "",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3207",
+    "subject": "Hỏi về đơn hàng",
+    "description": "Tôi muốn hoàn tiền sau khi bên vận chuyển làm mất hàng.",
+    "customer_email": "ops9@audit.example",
+    "account_tier": "Standard",
+    "order_id": "INV-D6"
+  },
+  {
+    "ticket_id": "AUD-3230",
+    "subject": "Compliance",
+    "description": "The audit team has requested a copy of the NDA.",
+    "customer_email": "ops10@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3253",
+    "subject": "Quick note",
+    "description": "Our store has a checkout outage right now. Every payment fails.",
+    "customer_email": "ops11@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3276",
+    "subject": "Khẩn cấp",
+    "description": "Đề xuất thay đổi màu hình nền cho dễ nhìn, từ tháng tới.",
+    "customer_email": "ops12@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3299",
+    "subject": "Can you help me?",
+    "description": "  ",
+    "customer_email": "ops13@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3322",
+    "subject": "Tài khoản",
+    "description": "Tôi quên mật khẩu, xin hỗ trợ.",
+    "customer_email": "ops14@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3345",
+    "subject": "Question",
+    "description": "Can I get a step-by-step guide to setting up reminder emails?",
+    "customer_email": "ops15@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3368",
+    "subject": "Subscription",
+    "description": "Could you remove two users who left the company?",
+    "customer_email": "ops16@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3391",
+    "subject": "Analytics",
+    "description": "Graphs are taking ten minutes to load for two people, but the CSV works.",
+    "customer_email": "ops17@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3414",
+    "subject": "No action needed",
+    "description": "Service was restored. How do I get a copy of the error report?",
+    "customer_email": "ops18@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  },
+  {
+    "ticket_id": "AUD-3437",
+    "subject": "Gửi chứng từ",
+    "description": "Chúng tôi cần bản sao tài liệu SOC 2.",
+    "customer_email": "ops19@audit.example",
+    "account_tier": "Standard",
+    "order_id": null
+  }
+]

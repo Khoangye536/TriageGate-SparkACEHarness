@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>TriageGate · Hộp thư hỗ trợ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 "Segoe UI",Arial,sans-serif;color:#182e36;background:#f4f6f4}
+:root{--deep:#102e33;--green:#006d59;--muted:#536b73;--line:#dce5e3}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,input,select{border:1px solid #cfdbd8;padding:9px 14px;border-radius:8px;background:white}
+button:hover{background:#edf6f3}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #11ac89}
+header{background:var(--deep);color:white}header>div,main{max-width:1490px;padding:0 4vw;margin:auto}
+header>div,.row,.toolbar,.bottom,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header>div{min-height:69px;justify-content:space-between;padding-block:10px}
+.brand{font-size:21px;font-weight:700;letter-spacing:-.6px}.brand small{font-size:12px;color:#abd0c5;letter-spacing:.5px}.brand svg{width:30px}
+.tag{font-size:12px;font-weight:650;background:#21484a;color:#aeebd6;border-radius:30px;padding:6px 12px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1px;line-height:1.18}h2{font-size:19px;line-height:1.36;overflow-wrap:anywhere}
+.sub{color:var(--muted);margin-top:6px;font-size:13px}.intro{margin:30px 0 21px;justify-content:space-between}
+.primary,button.primary:hover{border-color:var(--green);background:var(--green);color:white;font-weight:650}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.metric{border-radius:13px;background:white;border:1px solid var(--line);padding:15px 19px;text-align:left;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;font-weight:550;color:#425d63}
+.metric b{font-size:29px;letter-spacing:-1px;line-height:1.2;color:#133639}.metric[data-view=critical] b{color:#b03830}.metric[data-view=todo] b{color:#93600a}.metric[data-view=done] b{color:#00745b}
+.metric.active{border-color:#008164;box-shadow:0 0 0 1px #008164;background:#f2fcf7}
+.toolbar{margin-bottom:15px;gap:9px}.toolbar input{min-width:185px;flex:1}.toolbar select{max-width:100%}
+.layout{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(320px,1fr);gap:18px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 10px #15343303}
+.item,.listhead{display:grid;grid-template-columns:46px minmax(0,1fr) 96px;align-items:center;gap:12px;padding:15px 18px;width:100%;text-align:left}
+.item{border:0;border-radius:0;border-top:1px solid #e9eeec}.item.active{background:#e8f6f1;box-shadow:inset 4px 0 #047e66}
+.listhead{font-size:12px;color:var(--muted);font-weight:600;background:#f9fbfa;padding-block:10px}
+.subject{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;font-size:14px}
+.id,.meta{font-size:12px;color:var(--muted);display:block;overflow-wrap:anywhere}.id{margin-top:4px}.status{font-size:12px;font-weight:600;text-align:right}.wait{color:#935e03}.ok{color:#006a55}
+.badge{font-size:12px;font-weight:700;padding:5px 10px;border-radius:6px;background:#e8eff9;color:#345e95;display:inline-block;white-space:nowrap;justify-self:start}
+.P1{color:#a52720;background:#fce6e1}.P2{color:#8b520c;background:#fff1d5}
+.bottom{padding:12px 16px;border-top:1px solid var(--line);justify-content:space-between;color:var(--muted);font-size:13px}.bottom button{padding:6px 11px}
+aside{position:sticky;top:14px;padding:22px;max-height:calc(100vh - 32px);overflow:auto!important}
+aside p,.box{white-space:pre-wrap;overflow-wrap:anywhere}aside h2{margin:14px 0 8px}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);margin:20px 0 6px}
+.box{border-radius:9px;padding:13px 15px;background:#f3f6f5}.warn{background:#fff5df;color:#785010}
+.action{background:#e8f6f1;color:#104f46}.compare{display:grid;grid-template-columns:1fr 1fr;gap:9px}.compare b{display:block;margin:5px 0;font-weight:620}
+aside .primary{width:100%;margin-top:18px}#notice:not(:empty){padding:12px 16px;margin-bottom:16px;border-radius:10px;background:#fff2cf;color:#805508}
+footer{margin:19px 0 32px;color:var(--muted);font-size:12px}.empty{padding:36px;color:var(--muted);text-align:center}
+@media(max-width:930px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}.metrics{grid-template-columns:repeat(2,1fr)}.item,.listhead{grid-template-columns:42px minmax(0,1fr) 85px;padding-inline:12px}.meta{font-size:11px}}
+@media(max-width:520px){.toolbar>*{width:100%}.metrics{gap:8px}.metric{padding:12px}.brand small{display:none}header>div{gap:6px}.tag{font-size:10px}.compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#83e5c6"/><path stroke="#103e3c" stroke-width="3.2" fill="none" stroke-linecap="round" d="M9 10h18M9 17h8M9 24h5M19 23l3 3 6-8"/></svg>TriageGate <small>2.0</small></div><span id="engine" class="tag"></span></div></header>
+<main>
+<div class="intro row"><div><h1>Hộp thư hỗ trợ</h1><p id="meta" class="sub"></p></div><button class="primary" id="export">Xuất danh sách đã lọc ↓</button></div>
+<div id="notice" role="status"></div>
+<div class="metrics"><button data-view="all" class="metric active">Tổng yêu cầu<b></b></button><button data-view="critical" class="metric">Khẩn cấp · P1<b></b></button><button data-view="todo" class="metric">Chờ kiểm tra<b></b></button><button data-view="done" class="metric">Đã xem<b></b></button></div>
+<div class="toolbar"><input type="search" id="search" placeholder="Tìm mã hoặc nội dung yêu cầu…" aria-label="Tìm yêu cầu"><select id="category" aria-label="Nhóm xử lý"><option value="">Tất cả nhóm</option></select><select id="filter" aria-label="Lý do"><option value="">Mọi tình trạng</option><option value="missing">Thiếu thông tin</option><option value="conflict">Mâu thuẫn mức độ</option><option value="changed">Khác đề xuất AI</option><option value="fallback">Lỗi suy luận</option></select><button id="reset">Đặt lại</button></div>
+<div class="layout"><div class="panel"><div class="listhead"><span>Mức</span><span>Yêu cầu</span><span style="text-align:right">Trạng thái</span></div><div id="list"></div><div class="bottom"><span aria-live="polite" id="count"></span><div class="row"><button id="prev">‹ Trước</button><button id="next">Sau ›</button></div></div></div>
+<aside class="panel" id="details" aria-label="Chi tiết yêu cầu"></aside></div>
+<footer>Dữ liệu cục bộ · Trạng thái đã xem chỉ lưu trong trình duyệt này. Không có thao tác gửi thư, hoàn tiền hoặc thay đổi quyền. Tệp xuất có thể chứa nội dung riêng tư.</footer>
+</main>
+<script type="application/json" id="payload">{"rows":[{"ticket_id":"TKT-1001","subject":"Production checkout webhooks returning HTTP 503 for 35 minutes","description":"Since 07:35 UTC all POST /v2/webhooks/checkout deliveries to our production endpoint have been failing with HTTP 503 Service Unavailable. Approximately 420 customer orders are stalled in pending state. Status page still shows green.","priority":"P1","category":"outage","owner":"platform-oncall","missing":[],"conflict":false,"action":"Xác minh dịch vụ đang gián đoạn, phạm vi ảnh hưởng và báo trực vận hành.","review":true,"reasons":["Có dấu hiệu gián đoạn dịch vụ.","Đề xuất Spark khác quy tắc nguồn.","Cần người phụ trách xác nhận."],"model":{"priority":"P1","category":"billing"},"changed":true,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Enterprise"},{"ticket_id":"TKT-1002","subject":"Duplicate $1,200 charge on annual Enterprise seat renewal","description":"Our corporate card was billed $1,200.00 twice within two minutes for invoice INV-2026-99201. Please reverse the duplicate authorization immediately and confirm our seat count remains 25 active users.","priority":"P1","category":"billing","owner":"billing-ops","missing":[],"conflict":false,"action":"Đối chiếu giao dịch và quyền yêu cầu với bộ phận thanh toán. Chờ phê duyệt trước khi xử lý tiền.","review":true,"reasons":["Có dấu hiệu thu trùng.","Cần người phụ trách xác nhận."],"model":{"priority":"P1","category":"billing"},"changed":false,"mode":"spark","basis":"source","has_email":true,"has_order":true,"tier":"Enterprise"},{"ticket_id":"TKT-1003","subject":"SAML SSO certificate expires in 10 days — rotation instructions needed","description":"Our IdP admin noticed the SAML 2.0 signing certificate for our workspace expires on 2027-01-01. Could you send the zero-downtime certificate rotation steps and confirm whether dual-certificate staging is supported?","priority":"P2","category":"auth-security","owner":"identity-team","missing":[],"conflict":false,"action":"Xác minh danh tính và kiểm tra nhật ký truy cập. Không yêu cầu mật khẩu hoặc mã OTP.","review":true,"reasons":["Đề xuất Spark khác quy tắc nguồn.","Cần người phụ trách xác nhận."],"model":{"priority":"P2","category":"compliance"},"changed":true,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Business"},{"ticket_id":"TKT-1004","subject":"Monthly audit CSV export times out above 50,000 rows","description":"Whenever we export the December audit log (~54,000 rows) from Reports -\u003e Audit Trail, the spinner runs for 60 seconds and fails with Gateway Timeout (504). Exports under 10,000 rows succeed normally.","priority":"P2","category":"bug","owner":"support-engineering","missing":[],"conflict":false,"action":"Ghi lại phiên bản, bước tái hiện, ảnh hưởng và giải pháp tạm thời.","review":true,"reasons":["Đề xuất Spark khác quy tắc nguồn."],"model":{"priority":"P2","category":"compliance"},"changed":true,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Business"},{"ticket_id":"TKT-1005","subject":"Add 4 seats and update billing contact email","description":"We hired four new contractors starting next Monday. Please add 4 Pro seats to subscription SUB-2026-4410 and change the invoice recipient email from finance-old@cobalt-design.example to ap@cobalt-design.example.","priority":"P3","category":"account-admin","owner":"customer-success","missing":[],"conflict":false,"action":"Kiểm tra quyền quản trị và lấy xác nhận trước khi thay đổi tài khoản.","review":true,"reasons":["Đề xuất Spark khác quy tắc nguồn.","Cần người phụ trách xác nhận."],"model":{"priority":"P3","category":"how-to"},"changed":true,"mode":"spark","basis":"source","has_email":true,"has_order":true,"tier":"Pro"},{"ticket_id":"TKT-1006","subject":"How to route failed build alerts to a specific Slack channel","description":"We connected our Slack workspace yesterday, but all notifications go to #general. Is there a setting to send only failed build alerts to #eng-alerts while keeping deployment notices in #releases?","priority":"P3","category":"how-to","owner":"support-tier1","missing":[],"conflict":false,"action":"Tra cứu hướng dẫn phù hợp và kiểm tra các bước trước khi trả lời.","review":true,"reasons":["Đề xuất Spark khác quy tắc nguồn."],"model":{"priority":"P3","category":"feature-request"},"changed":true,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Starter"},{"ticket_id":"TKT-1007","subject":"Android 15 push notifications delayed by 5 minutes","description":"After updating to app version 4.8.2 on Pixel 9 (Android 15), approval push notifications arrive 4 to 6 minutes late unless the app is open in the foreground. iOS devices on our team receive them instantly.","priority":"P2","category":"bug","owner":"support-engineering","missing":[],"conflict":false,"action":"Ghi lại phiên bản, bước tái hiện, ảnh hưởng và giải pháp tạm thời.","review":false,"reasons":[],"model":{"priority":"P2","category":"bug"},"changed":false,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Business"},{"ticket_id":"TKT-1008","subject":"Request for latest SOC 2 Type II report for vendor review","description":"Our security team is conducting our annual Q1 vendor compliance review and needs a copy of your latest SOC 2 Type II attestation report and bridge letter by January 15.","priority":"P3","category":"compliance","owner":"trust-ops","missing":[],"conflict":false,"action":"Xác minh phạm vi yêu cầu và quyền tiếp cận tài liệu trước khi chia sẻ.","review":true,"reasons":["Đề xuất Spark khác quy tắc nguồn.","Cần người phụ trách xác nhận."],"model":{"priority":"P2","category":"compliance"},"changed":true,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Enterprise"},{"ticket_id":"TKT-1009","subject":"Refund needed for my order from last Tuesday","description":"Hi, I accidentally purchased the wrong add-on bundle last Tuesday and would like a full refund back to my original payment method as soon as possible. Please email me the receipt once processed.","priority":"P2","category":"billing","owner":"triage-lead","missing":["customer_email","order_id"],"conflict":false,"action":"Tạm dừng thao tác. Yêu cầu bổ sung email liên hệ và mã đơn hoặc hóa đơn.","review":true,"reasons":["Thiếu email liên hệ, mã đơn hoặc hóa đơn.","Đề xuất Spark khác quy tắc nguồn.","Cần người phụ trách xác nhận."],"model":{"priority":"P1","category":"billing"},"changed":true,"mode":"spark","basis":"source","has_email":false,"has_order":false,"tier":"Pro"},{"ticket_id":"TKT-1010","subject":"Cannot access workspace","description":"","priority":"P2","category":"incomplete","owner":"triage-lead","missing":["description","account_tier"],"conflict":false,"action":"Tạm dừng thao tác. Yêu cầu bổ sung mô tả và gói dịch vụ.","review":true,"reasons":["Thiếu mô tả, gói dịch vụ."],"model":{"priority":"P2","category":"incomplete"},"changed":false,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":""},{"ticket_id":"TKT-1011","subject":"URGENT ASAP!!! SITE UNUSABLE EMERGENCY!!!","description":"Hey team, love the app! Could you maybe add a softer midnight-blue shade to the dark mode theme toggle sometime next quarter? Totally not blocking anything, just a cosmetic nice-to-have for our designers.","priority":"P3","category":"feature-request","owner":"product-feedback","missing":[],"conflict":true,"action":"Xác nhận ảnh hưởng thực tế và ghi nhận đề xuất cho nhóm sản phẩm.","review":true,"reasons":["Mức khẩn trong tiêu đề và tác động thực tế khác nhau."],"model":{"priority":"P3","category":"feature-request"},"changed":false,"mode":"spark","basis":"source","has_email":true,"has_order":false,"tier":"Starter"},{"ticket_id":"TKT-1012","subject":"Quick billing note whenever you have a moment","description":"Hi there, no rush at all, just noticed our card was charged $490 twice this morning on invoice INV-2026-99418 and our production workspace for 45 active agents is now locked with 'Payment Hold' so nobody can log in or process customer orders.","priority":"P1","category":"billing","owner":"platform-oncall","missing":[],"conflict":true,"action":"Báo trực vận hành để kiểm tra truy cập. Tách yêu cầu đối soát cho nhóm thanh toán.","review":true,"reasons":["Có dấu hiệu gián đoạn dịch vụ.","Mức khẩn trong tiêu đề và tác động thực tế khác nhau.","Cần người phụ trách xác nhận."],"model":{"priority":"P1","category":"billing"},"changed":false,"mode":"spark","basis":"source","has_email":true,"has_order":true,"tier":"Enterprise"}],"meta":{"id":"928549e2166a2a018172a67cc22e094ce375bed25aa5bba7d7039af68e3f928e","time":"2026-12-22T16:45:25.214Z","profile":"light","device":"cpu","threads":3,"engine":"Spark 1.7B · 12/12 yêu cầu","notice":""}}</script>
+<script>
+'use strict'
+const $=s=>document.getElementById(s),{rows,meta}=JSON.parse($('payload').textContent)
+const names={outage:'Sự cố dịch vụ',billing:'Thanh toán','auth-security':'Truy cập & bảo mật',bug:'Lỗi phần mềm','account-admin':'Quản trị tài khoản','how-to':'Hướng dẫn',compliance:'Tuân thủ','feature-request':'Đề xuất tính năng',incomplete:'Cần làm rõ'}
+const byId=new Map(rows.map(r=>[r.ticket_id,r]))
+const key='triagegate-v2-'+meta.id
+let seen=new Set(),view='all',page=0,selected=null,visible=[]
+const pagesize=12
+function node(tag,txt,cls,parent){
+ const n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;if(parent)parent.append(n);return n
+}
+function storageError(){ $('notice').textContent='Trình duyệt không cho lưu trạng thái. Hãy xuất CSV trước khi đóng.' }
+$('engine').textContent=meta.engine
+$('meta').textContent=new Date(meta.time).toLocaleString('vi-VN')+'   ·   '+meta.profile+'   ·   '+meta.device.toUpperCase()+'   ·   '+meta.threads+' luồng'
+$('notice').textContent=meta.notice
+try{seen=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(id=>byId.has(id)))}catch{storageError()}
+for(const [k,v] of Object.entries(names)){node('option',v,'',$('category')).value=k}
+const normalized=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
+const texts=rows.map(r=>normalized([r.ticket_id,r.subject,r.description,r.owner].join(' ')))
+const views={all:()=>true,critical:r=>r.priority==='P1',todo:r=>r.review&&!seen.has(r.ticket_id),done:r=>seen.has(r.ticket_id)}
+function detail(r){
+ const d=$('details');d.replaceChildren();d.scrollTop=0
+ if(!r){node('p','Không có yêu cầu phù hợp.','empty',d);return}
+ const box=node('div','','row',d);node('span',r.priority,'badge '+r.priority,box);node('b',r.ticket_id,'meta',box)
+ node('h2',r.subject||'Chưa có tiêu đề','',d)
+ node('p',r.description||'Không có mô tả.','',d)
+ node('div','Email '+(r.has_email?'đã cung cấp':'trống')+'  ·  Mã đơn '+(r.has_order?'đã cung cấp':'trống')+'  ·  '+(r.tier||'Thiếu gói'),'sub',d)
+ node('h3','Đối chiếu phân loại','',d)
+ const cmp=node('div','','compare',d)
+ for(const [title,rec] of [['Spark',r.model],['Kết quả',r]]){
+  const cell=node('div','','box',cmp);node('span',title,'meta',cell)
+  node('b',rec?rec.priority+' · '+names[rec.category]:r.mode==='fallback'?'Không có phản hồi':'Không chạy AI','',cell)
+ }
+ node('div','Nhóm tiếp nhận · '+r.owner,'sub',d)
+ if(r.reasons.length){node('h3','Cần kiểm tra','',d);node('div',r.reasons.join('\n'),'box warn',d)}
+ node('h3','Bước tiếp theo','',d);node('div',r.action,'box action',d)
+ const btn=node('button',seen.has(r.ticket_id)?'Hoàn tác đã xem':'Đánh dấu đã xem','primary',d)
+ btn.onclick=()=>{if(seen.has(r.ticket_id))seen.delete(r.ticket_id);else seen.add(r.ticket_id)
+ try{localStorage.setItem(key,JSON.stringify([...seen]))}catch{storageError()}draw()}
+}
+function draw(){
+ const q=normalized($('search').value.trim()),c=$('category').value,f=$('filter').value
+ for(const m of document.querySelectorAll('.metric')){
+   m.classList.toggle('active',m.dataset.view===view);m.setAttribute('aria-pressed',String(m.dataset.view===view))
+   m.querySelector('b').textContent=rows.filter(views[m.dataset.view]).length
+ }
+ visible=rows.filter((r,i)=>views[view](r)&&(!q||texts[i].includes(q))&&(!c||r.category===c)&&(!f||(f==='missing'?r.missing.length:f==='fallback'?r.mode==='fallback':r[f])))
+ page=Math.max(0,Math.min(page,Math.ceil(visible.length/pagesize)-1))
+ const a=page*pagesize,part=visible.slice(a,a+pagesize)
+ if(!part.includes(selected))selected=part[0]
+ const list=$('list');list.replaceChildren()
+ for(const r of part){
+   const item=node('button','','item'+(selected===r?' active':''),list)
+   node('span',r.priority,'badge '+r.priority,item)
+   const mid=node('span','','',item);mid.style.minWidth='0'
+   node('span',r.subject||'Chưa có tiêu đề','subject',mid);node('span',r.ticket_id+'  ·  '+names[r.category],'id',mid)
+   const done=seen.has(r.ticket_id)
+   node('span',done?'Đã xem':r.review?'Chờ kiểm tra':'Đã xếp nhóm','status '+(!done&&r.review?'wait':'ok'),item)
+   item.onclick=()=>{selected=r;draw();if(innerWidth<=930)$('details').scrollIntoView({block:'start'})}
+ }
+ if(!part.length)node('div','Không có kết quả','empty',list)
+ $('count').textContent=(visible.length?(a+1)+'–'+(a+part.length):'0')+' / '+visible.length+' yêu cầu'
+ $('prev').disabled=page===0;$('next').disabled=a+pagesize>=visible.length;$('export').disabled=!visible.length
+ detail(selected)
+}
+for(const m of document.querySelectorAll('.metric'))m.onclick=()=>{page=0;view=m.dataset.view;draw()}
+function reset(){page=0;draw()}
+$('search').oninput=reset;$('category').onchange=reset;$('filter').onchange=reset
+$('reset').onclick=()=>{view='all';$('search').value=$('category').value=$('filter').value='';reset()}
+$('next').onclick=()=>{page++;draw()};$('prev').onclick=()=>{page--;draw()}
+$('export').onclick=()=>{
+ const esc=x=>{let s=String(x);if(/^[\s\u0000-\u001f]*[=+@＝＋－＠-]/u.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
+ const csv=['ticket_id,subject,priority,category,owner,action,review,seen',...visible.map(r=>[r.ticket_id,r.subject,r.priority,r.category,r.owner,r.action,r.review,seen.has(r.ticket_id)].map(esc).join(','))].join('\r\n')
+ const link=node('a','');link.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));link.download='TriageGate-'+meta.id.slice(0,10)+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+}
+draw()
+</script>
+</body></html>

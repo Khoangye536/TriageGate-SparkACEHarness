@@ -1,0 +1,439 @@
+{
+  "labels": [
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P3",
+      "category": "how-to"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P2",
+      "category": "bug"
+    },
+    {
+      "priority": "P2",
+      "category": "compliance"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    },
+    {
+      "priority": "P2",
+      "category": "incomplete"
+    },
+    {
+      "priority": "P3",
+      "category": "feature-request"
+    },
+    {
+      "priority": "P1",
+      "category": "billing"
+    }
+  ],
+  "records": [
+    {
+      "key": "5ff5ef7bb0dff0d11ea97823f181c7c6bb2f59b37d3b46938af4f64292012cf7",
+      "count": 3,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P2",
+          "category": "compliance"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 17643,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "billing P1\nbilling P1\ncompliance P2 [end of text]\n\n\n",
+        "ms": 17643,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "26",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "570735880df68405451219dacdf6c0951fcecaba2f7d6493d5bf3ff7cf64f836",
+        "log_sha256": "be28743de6910e9b4660d6575644a9ff072a98ed06110eb0f63bd945e69e5b07",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "93a577fc8ac159497e45590892ffae2f4c20f2db4ad7f1480ae3575125015a41",
+      "count": 4,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P2",
+          "category": "compliance"
+        },
+        {
+          "priority": "P3",
+          "category": "how-to"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        },
+        {
+          "priority": "P2",
+          "category": "bug"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 20423,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "compliance P2\nhow-to P3\nfeature-request P3\nbug P2 [end of text]\n\n\n",
+        "ms": 20423,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "32",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "7ba91aec00ebebc984a7b6afbe39b80bc89662855fb22eb09345688bf5149858",
+        "log_sha256": "90b211bc8d2b0c36ad733edcc61e5cd06f0675cbb9393e1abcd10c1a0f0728f8",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "66a1d56533d1b8e65193929b1c1394fc283ff43004dba7ca623a0bc8863b1fc2",
+      "count": 4,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P2",
+          "category": "compliance"
+        },
+        {
+          "priority": "P1",
+          "category": "billing"
+        },
+        {
+          "priority": "P2",
+          "category": "incomplete"
+        },
+        {
+          "priority": "P3",
+          "category": "feature-request"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 17597,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "compliance P2\nbilling P1\nincomplete P2\nfeature-request P3 [end of text]\n\n\n",
+        "ms": 17597,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "32",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "b96ed4e9c4192e6fa06f65a7e9855db38797fda4e00c27b61c2b7f447ae81fc9",
+        "log_sha256": "ab91fabcd7887cb32fdee07460ea7bbc0c8ffc7f4396235a0d0c97c22df591c0",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "bd0bb96a20dd71e90269001a1b61d9829a9de0feaff9d0bd8f0b5dd6ba43a3a4",
+      "count": 1,
+      "hit": false,
+      "status": "spark",
+      "labels": [
+        {
+          "priority": "P1",
+          "category": "billing"
+        }
+      ],
+      "attempts": [
+        {
+          "device": "cpu",
+          "ms": 10324,
+          "status": "ok"
+        }
+      ],
+      "result": {
+        "text": "billing P1 [end of text]\n\n\n",
+        "ms": 10324,
+        "args": [
+          "--offline",
+          "-t",
+          "3",
+          "-c",
+          "2048",
+          "-b",
+          "128",
+          "-ub",
+          "64",
+          "-n",
+          "14",
+          "--temp",
+          "0",
+          "--seed",
+          "73",
+          "--no-warmup",
+          "--no-conversation",
+          "--simple-io",
+          "--color",
+          "off",
+          "--no-display-prompt",
+          "-ngl",
+          "0",
+          "-f",
+          "prompt.txt",
+          "--grammar-file",
+          "format.gbnf",
+          "--no-repack",
+          "-fa",
+          "off"
+        ],
+        "prompt_sha256": "767aba1a64a47b61b868fd3d21ce46c3f074304c9741c9d3a8e667ceb1421636",
+        "log_sha256": "12e86bf0e28baf2b6bec9e7e7516505e1b5362755f3e86abb358988d5517eab6",
+        "approvals": [
+          {
+            "tool": "read",
+            "targets": [
+              "llama-completion.exe"
+            ]
+          },
+          {
+            "tool": "read",
+            "targets": [
+              "Spark-X2.6-1.7B-Q4_K_M.gguf"
+            ]
+          },
+          {
+            "tool": "write",
+            "targets": [
+              "prompt.txt",
+              "format.gbnf",
+              "codes.txt",
+              "runtime.log"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "identity": {
+    "modelSha": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+    "exeSha": "3bea3a2ed9a75a57daeb5148886d4811fe62d45f4d12d851750e0a0fcfcc995d",
+    "implSha": "b10e3ca0050fa1b18ba0d8f5f4710c85af2aa19563c1fa562353d39fd71f54b7",
+    "bridge": "f86116e832e9bf931a5fab406d6d63014ce8f61147c62e8bd2200c1b2c7a3d35",
+    "harness": {
+      "module": "StructuredSkillExecutor",
+      "version": "0.1.0",
+      "commit": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+      "sha256": "7cd93d885c53af6067398c67f0dc261812f38466d583b89a21add9cee980b12c"
+    }
+  },
+  "hw": {
+    "total": 7.69,
+    "free": 2.33,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "cfg": {
+    "profile": "light",
+    "device": "cpu",
+    "threads": 3,
+    "batch": 6,
+    "ctx": 2048,
+    "micro": 64,
+    "timeout": 480,
+    "jobs": 1,
+    "reduced": false
+  },
+  "reason": null
+}

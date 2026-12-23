@@ -1,0 +1,169 @@
+[
+  {
+    "set": "sample_tickets",
+    "variant": "codes",
+    "total": 12,
+    "with_priority": 10,
+    "ms": 56881,
+    "raw_priority": 3,
+    "raw_categories": 7,
+    "final_priority": 10,
+    "final_categories": 12,
+    "review": 12,
+    "critical_expected": 3,
+    "critical_found": 3,
+    "mismatches": []
+  },
+  {
+    "set": "sample_tickets",
+    "variant": "words",
+    "total": 12,
+    "with_priority": 10,
+    "ms": 65987,
+    "raw_priority": 9,
+    "raw_categories": 7,
+    "final_priority": 10,
+    "final_categories": 12,
+    "review": 11,
+    "critical_expected": 3,
+    "critical_found": 3,
+    "mismatches": []
+  },
+  {
+    "set": "validation",
+    "variant": "codes",
+    "total": 16,
+    "with_priority": 16,
+    "ms": 44537,
+    "raw_priority": 6,
+    "raw_categories": 7,
+    "final_priority": 16,
+    "final_categories": 16,
+    "review": 16,
+    "critical_expected": 4,
+    "critical_found": 4,
+    "mismatches": []
+  },
+  {
+    "set": "validation",
+    "variant": "words",
+    "total": 16,
+    "with_priority": 16,
+    "ms": 48188,
+    "raw_priority": 9,
+    "raw_categories": 8,
+    "final_priority": 16,
+    "final_categories": 16,
+    "review": 15,
+    "critical_expected": 4,
+    "critical_found": 4,
+    "mismatches": []
+  },
+  {
+    "set": "extended",
+    "variant": "words",
+    "total": 24,
+    "with_priority": 24,
+    "ms": 66811,
+    "raw_priority": 18,
+    "raw_categories": 13,
+    "final_priority": 22,
+    "final_categories": 21,
+    "review": 19,
+    "critical_expected": 5,
+    "critical_found": 4,
+    "mismatches": [
+      {
+        "id": "EXT-610",
+        "bad": [
+          "missing"
+        ],
+        "predicted": [
+          "P1",
+          "billing"
+        ],
+        "expected": [
+          "P1",
+          "billing"
+        ],
+        "review": true
+      },
+      {
+        "id": "EXT-617",
+        "bad": [
+          "category",
+          "priority"
+        ],
+        "predicted": [
+          "P2",
+          "incomplete"
+        ],
+        "expected": [
+          "P1",
+          "outage"
+        ],
+        "review": true
+      },
+      {
+        "id": "EXT-645",
+        "bad": [
+          "priority"
+        ],
+        "predicted": [
+          "P1",
+          "bug"
+        ],
+        "expected": [
+          "P2",
+          "bug"
+        ],
+        "review": true
+      },
+      {
+        "id": "EXT-680",
+        "bad": [
+          "conflict"
+        ],
+        "predicted": [
+          "P1",
+          "auth-security"
+        ],
+        "expected": [
+          "P1",
+          "auth-security"
+        ],
+        "review": true
+      },
+      {
+        "id": "EXT-694",
+        "bad": [
+          "category"
+        ],
+        "predicted": [
+          "P2",
+          "compliance"
+        ],
+        "expected": [
+          "P2",
+          "auth-security"
+        ],
+        "review": true
+      },
+      {
+        "id": "EXT-771",
+        "bad": [
+          "category"
+        ],
+        "predicted": [
+          "P3",
+          "feature-request"
+        ],
+        "expected": [
+          "P3",
+          "how-to"
+        ],
+        "review": true
+      }
+    ]
+  }
+]

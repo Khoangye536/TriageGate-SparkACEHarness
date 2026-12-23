@@ -1,0 +1,110 @@
+[
+  {
+    "set": "sample_tickets",
+    "variant": "codes",
+    "total": 12,
+    "with_priority": 10,
+    "ms": 56881,
+    "raw_priority": 3,
+    "raw_categories": 7,
+    "final_priority": 10,
+    "final_categories": 12,
+    "review": 12,
+    "critical_expected": 3,
+    "critical_found": 3,
+    "mismatches": []
+  },
+  {
+    "set": "sample_tickets",
+    "variant": "words",
+    "total": 12,
+    "with_priority": 10,
+    "ms": 65987,
+    "raw_priority": 9,
+    "raw_categories": 7,
+    "final_priority": 10,
+    "final_categories": 12,
+    "review": 11,
+    "critical_expected": 3,
+    "critical_found": 3,
+    "mismatches": []
+  },
+  {
+    "set": "validation",
+    "variant": "codes",
+    "total": 16,
+    "with_priority": 16,
+    "ms": 44537,
+    "raw_priority": 6,
+    "raw_categories": 7,
+    "final_priority": 16,
+    "final_categories": 16,
+    "review": 16,
+    "critical_expected": 4,
+    "critical_found": 4,
+    "mismatches": []
+  },
+  {
+    "set": "validation",
+    "variant": "words",
+    "total": 16,
+    "with_priority": 16,
+    "ms": 48188,
+    "raw_priority": 9,
+    "raw_categories": 8,
+    "final_priority": 16,
+    "final_categories": 16,
+    "review": 15,
+    "critical_expected": 4,
+    "critical_found": 4,
+    "mismatches": []
+  },
+  {
+    "set": "extended",
+    "variant": "words",
+    "total": 24,
+    "with_priority": 24,
+    "ms": 66811,
+    "raw_priority": 18,
+    "raw_categories": 13,
+    "final_priority": 24,
+    "final_categories": 24,
+    "review": 19,
+    "critical_expected": 5,
+    "critical_found": 5,
+    "mismatches": []
+  },
+  {
+    "set": "audit",
+    "variant": "words",
+    "total": 20,
+    "with_priority": 20,
+    "ms": 60840,
+    "raw_priority": 8,
+    "raw_categories": 11,
+    "final_priority": 19,
+    "final_categories": 19,
+    "review": 20,
+    "critical_expected": 4,
+    "critical_found": 3,
+    "mismatches": [
+      {
+        "id": "AUD-3023",
+        "bad": [
+          "category",
+          "priority",
+          "missing"
+        ],
+        "predicted": [
+          "P3",
+          "how-to"
+        ],
+        "expected": [
+          "P1",
+          "billing"
+        ],
+        "review": true
+      }
+    ]
+  }
+]

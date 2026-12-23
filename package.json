@@ -1,0 +1,14 @@
+{
+  "name": "triagegate-local",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.11"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node check.mjs",
+    "start": "node app.mjs run"
+  }
+}

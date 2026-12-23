@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "operations": {
+    "classify": {
+      "description": "Predict one priority and category for each local record. Expose no external tools.",
+      "tool": "op_local_triage",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "prompt",
+          "grammar",
+          "count",
+          "cfg"
+        ],
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "maxLength": 12000
+          },
+          "grammar": {
+            "type": "string",
+            "maxLength": 512
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 32
+          },
+          "cfg": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "node": "v26.13.0",
+  "ecc_commit": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+  "ecc_files": 25,
+  "tests": "29",
+  "pass": "29",
+  "coverage": "ℹ all files    |  95.75 |    89.04 |   93.88 |",
+  "scope": "Node application and src modules. Browser DOM simulated. Python bridge exercised via subprocess. No GPU benchmark.",
+  "source_sha256": {
+    "app.mjs": "a9446cdeff0d1a050b729a851914d6fb8692654cdd5c4b5f4758c37fd33bc4d9",
+    "src/engine.mjs": "432f55f18cf9f8e0259cf0a1dd05862e70e964c157defddabad90bd3a6e789c7",
+    "src/harness.mjs": "ea9e21d89f3ac298edafe3d1636fb4c1ffafb9536ab4a0a0c845894a2f1d96a4",
+    "src/index.mjs": "4c0464a61ce8cac89efcc9d56d65d5d1b5c8bbe7288b2b28c8023232fda847f8",
+    "src/io.mjs": "f4fbc778ba55c73220de68fd5c4545805e6369437ba0f322305dc8df0016860c",
+    "src/policy.mjs": "ea1f82dd3803e3f99ac79d1e3184ef9d427d37006bf45b9d6288e89fa477d61b",
+    "src/report.mjs": "afb0d9294ff843e7e410655cec2d8831441293c41bcf8d2eb2369507ece9cee1",
+    "src/review.html": "a3733fc2c5468e330ba1ea7bbd5991f025c4537bcae0a6f1b0839c1253acd536",
+    "src/util.mjs": "d4eadeb3215e000f322bb8f6a90c8680898f358add516ddaba1e4ccbc22fe1ce",
+    "bridge/execute.py": "f86116e832e9bf931a5fab406d6d63014ce8f61147c62e8bd2200c1b2c7a3d35",
+    "tools/prepare.py": "3ad4abaed662a4afe3dfb89daf5a21006ff9c3d54574fc1926125b4037bd6f79"
+  }
+}

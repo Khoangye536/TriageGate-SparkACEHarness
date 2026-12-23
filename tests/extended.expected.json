@@ -1,0 +1,177 @@
+[
+  {
+    "ticket_id": "EXT-610",
+    "priority": "P1",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "EXT-617",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-624",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-631",
+    "priority": "P2",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "EXT-638",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-645",
+    "priority": "P2",
+    "category": "bug",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-652",
+    "priority": "P3",
+    "category": "account-admin",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-659",
+    "priority": "P3",
+    "category": "compliance",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-666",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-673",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-680",
+    "priority": "P1",
+    "category": "auth-security",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-687",
+    "priority": "P2",
+    "category": "incomplete",
+    "conflict": false,
+    "missing": [
+      "description",
+      "customer_email"
+    ]
+  },
+  {
+    "ticket_id": "EXT-694",
+    "priority": "P2",
+    "category": "auth-security",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-701",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-708",
+    "priority": "P2",
+    "category": "bug",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-715",
+    "priority": "P1",
+    "category": "billing",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-722",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-729",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-736",
+    "priority": "P3",
+    "category": "account-admin",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-743",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-750",
+    "priority": "P2",
+    "category": "auth-security",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-757",
+    "priority": "P2",
+    "category": "bug",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-764",
+    "priority": "P3",
+    "category": "compliance",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "EXT-771",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  }
+]

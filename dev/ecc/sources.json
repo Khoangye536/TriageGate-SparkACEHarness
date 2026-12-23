@@ -1,0 +1,31 @@
+{
+  "repo": "https://github.com/affaan-m/ECC",
+  "commit": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+  "files": {
+    "LICENSE": "b832b6f642312312367c07688dc7426db40a82ed",
+    "skills/tdd-workflow/SKILL.md": "1ae6c43cd718b57fca7827058b34ffb768238772",
+    "skills/eval-harness/SKILL.md": "133193446a3116e96648081aabcf4f2ea863b0e0",
+    "skills/verification-loop/SKILL.md": "c76c51b8c7f103b5b6a5531c038c1b2248662970",
+    "skills/security-review/SKILL.md": "0cae2f1e6163c32dc1b5e384b54eb6e007b8a9f8",
+    "skills/python-testing/SKILL.md": "8e68a084ad890afb901c43741a733e6d076958b0",
+    "skills/python-patterns/SKILL.md": "ced3d588d816fb6880dfef4d67f30cab9d1b82df",
+    "skills/backend-patterns/SKILL.md": "1142d0a51de34808f8493bac40b68aa745dcd80e",
+    "skills/coding-standards/SKILL.md": "051cccec47d1191129207aeadaf2a749c0b7c4e4",
+    "skills/continuous-learning-v2/SKILL.md": "678cf0cce0d11be0131c3b841c24a802eb371f80",
+    "skills/cost-aware-llm-pipeline/SKILL.md": "e38c15c6d355dfb97c44b9de40f7cb235bfd3f9f",
+    "skills/ai-regression-testing/SKILL.md": "e8dac65b1792ead1289090e3db0326ec00c26fbf",
+    "skills/benchmark/SKILL.md": "3020088b5932d0db9275e19c7c0047c92abf84d3",
+    "skills/e2e-testing/SKILL.md": "66e9370d8016974c35538c2caa3758dd3519172d",
+    "skills/frontend-patterns/SKILL.md": "a63977a8b0a8896217a884cdf9e6d49fc8771be6",
+    "skills/strategic-compact/SKILL.md": "52dccf6bdd434b5a04a1e0ed9c7ec1d2860d10ae",
+    "skills/agent-harness-construction/SKILL.md": "4830684f19cfd7b51baff04e1001d990f6cb1715",
+    "skills/iterative-retrieval/SKILL.md": "5b4fbcd58c38701a8ef6a43f80b820f792716982",
+    "rules/common/testing.md": "416c1c28c7578d26fa7cfe4cccc672166aefc002",
+    "rules/common/security.md": "49624c03a981a0e16e1cbfd22846936c2ebfc287",
+    "rules/common/performance.md": "a60538530a555417ce42d18b44a0ab0e9e764d04",
+    "rules/common/coding-style.md": "dd947d89ecd6d88e9981c8571e5054d7dd477a8f",
+    "rules/common/development-workflow.md": "ae070be2f0b0580a836498fdd75bf962e3eb74ec",
+    "commands/checkpoint.md": "68166cba10afa94d4c62efa97da939fd18dbf738",
+    "commands/test-coverage.md": "0af60e88b6a8627ad7d5fc45f900296f9b35a88d"
+  }
+}

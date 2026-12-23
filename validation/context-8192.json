@@ -1,0 +1,337 @@
+{
+  "trial": "CPU with large-context settings only. Simulated profile selection. Actual hardware in hw. No GPU.",
+  "hw": {
+    "total": 7.69,
+    "free": 2.17,
+    "cores": 8,
+    "gpu": 0,
+    "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+    "os": "win32 x64",
+    "node": "v26.13.0"
+  },
+  "cfg": {
+    "profile": "power",
+    "device": "cpu",
+    "threads": 3,
+    "batch": 28,
+    "ctx": 8192,
+    "micro": 256,
+    "timeout": 900,
+    "jobs": 1,
+    "reduced": false
+  },
+  "total_ms": 43114,
+  "groups": 1,
+  "checked": 24,
+  "spark": 24,
+  "raw_priority": 9,
+  "raw_categories": 6,
+  "cache": 0,
+  "run": {
+    "labels": [
+      {
+        "priority": "P2",
+        "category": "compliance"
+      },
+      {
+        "priority": "P1",
+        "category": "outage"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P1",
+        "category": "billing"
+      },
+      {
+        "priority": "P3",
+        "category": "feature-request"
+      },
+      {
+        "priority": "P2",
+        "category": "bug"
+      },
+      {
+        "priority": "P3",
+        "category": "incomplete"
+      },
+      {
+        "priority": "P1",
+        "category": "billing"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P2",
+        "category": "compliance"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P2",
+        "category": "compliance"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P2",
+        "category": "compliance"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P2",
+        "category": "bug"
+      },
+      {
+        "priority": "P2",
+        "category": "bug"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P1",
+        "category": "billing"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P3",
+        "category": "how-to"
+      },
+      {
+        "priority": "P3",
+        "category": "incomplete"
+      },
+      {
+        "priority": "P1",
+        "category": "outage"
+      }
+    ],
+    "records": [
+      {
+        "key": "306c0b9d9695d2ddfd07ace39a04251cdffbb938522ec04f2a71158d6c6cbda0",
+        "count": 24,
+        "hit": false,
+        "status": "spark",
+        "labels": [
+          {
+            "priority": "P2",
+            "category": "compliance"
+          },
+          {
+            "priority": "P1",
+            "category": "outage"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P1",
+            "category": "billing"
+          },
+          {
+            "priority": "P3",
+            "category": "feature-request"
+          },
+          {
+            "priority": "P2",
+            "category": "bug"
+          },
+          {
+            "priority": "P3",
+            "category": "incomplete"
+          },
+          {
+            "priority": "P1",
+            "category": "billing"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P2",
+            "category": "compliance"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P2",
+            "category": "compliance"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P2",
+            "category": "compliance"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P2",
+            "category": "bug"
+          },
+          {
+            "priority": "P2",
+            "category": "bug"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P1",
+            "category": "billing"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P3",
+            "category": "how-to"
+          },
+          {
+            "priority": "P3",
+            "category": "incomplete"
+          },
+          {
+            "priority": "P1",
+            "category": "outage"
+          }
+        ],
+        "attempts": [
+          {
+            "device": "cpu",
+            "ms": 42374,
+            "status": "ok"
+          }
+        ],
+        "result": {
+          "text": "compliance P2\noutage P1\nhow-to P3\nbilling P1\nfeature-request P3\nbug P2\nincomplete P3\nbilling P1\nhow-to P3\ncompliance P2\nhow-to P3\ncompliance P2\nhow-to P3\ncompliance P2\nhow-to P3\nhow-to P3\nbug P2\nbug P2\nhow-to P3\nbilling P1\nhow-to P3\nhow-to P3\nincomplete P3\noutage P1 [end of text]\n\n\n",
+          "ms": 42374,
+          "args": [
+            "--offline",
+            "-t",
+            "3",
+            "-c",
+            "8192",
+            "-b",
+            "512",
+            "-ub",
+            "256",
+            "-n",
+            "152",
+            "--temp",
+            "0",
+            "--seed",
+            "73",
+            "--no-warmup",
+            "--no-conversation",
+            "--simple-io",
+            "--color",
+            "off",
+            "--no-display-prompt",
+            "-ngl",
+            "0",
+            "-f",
+            "prompt.txt",
+            "--grammar-file",
+            "format.gbnf",
+            "--no-repack",
+            "-fa",
+            "off"
+          ],
+          "prompt_sha256": "8fa260cb897656910227ab26e709e6ef1ab17be02b6dc0f90d763c7e464b1a7a",
+          "log_sha256": "aec8706e696defc68634bbb38622427e332a8772964601ea5fe1f4946f4cb9e6",
+          "approvals": [
+            {
+              "tool": "read",
+              "targets": [
+                "llama-completion.exe"
+              ]
+            },
+            {
+              "tool": "read",
+              "targets": [
+                "Spark-X2.6-1.7B-Q4_K_M.gguf"
+              ]
+            },
+            {
+              "tool": "write",
+              "targets": [
+                "prompt.txt",
+                "format.gbnf",
+                "codes.txt",
+                "runtime.log"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "identity": {
+      "modelSha": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+      "exeSha": "3bea3a2ed9a75a57daeb5148886d4811fe62d45f4d12d851750e0a0fcfcc995d",
+      "implSha": "b10e3ca0050fa1b18ba0d8f5f4710c85af2aa19563c1fa562353d39fd71f54b7",
+      "bridge": "f86116e832e9bf931a5fab406d6d63014ce8f61147c62e8bd2200c1b2c7a3d35",
+      "harness": {
+        "module": "StructuredSkillExecutor",
+        "version": "0.1.0",
+        "commit": "45b8d5fa06f744e035667becd115bef1b1b212e1",
+        "sha256": "7cd93d885c53af6067398c67f0dc261812f38466d583b89a21add9cee980b12c"
+      }
+    },
+    "hw": {
+      "total": 7.69,
+      "free": 2.17,
+      "cores": 8,
+      "gpu": 0,
+      "cpu": "Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz",
+      "os": "win32 x64",
+      "node": "v26.13.0"
+    },
+    "cfg": {
+      "profile": "power",
+      "device": "cpu",
+      "threads": 3,
+      "batch": 28,
+      "ctx": 8192,
+      "micro": 256,
+      "timeout": 900,
+      "jobs": 1,
+      "reduced": false
+    },
+    "reason": null
+  }
+}

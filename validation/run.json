@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "id": "928549e2166a2a018172a67cc22e094ce375bed25aa5bba7d7039af68e3f928e",
+  "time": "2026-12-22T16:45:25.214Z",
+  "profile": "light",
+  "device": "cpu",
+  "threads": 3,
+  "engine": "Spark 1.7B · 12/12 yêu cầu",
+  "notice": "",
+  "source": "746b30dec53c5d91c4bc2c426f9f6b281908c3650b613236fc98788844b082ce",
+  "ids": "4596362b1d7c8bea8cf9818da46c013ac12decba10e423b9c9e1aacb275a7c0d",
+  "total": 12,
+  "spark": 12,
+  "fallback": 0,
+  "review": 11,
+  "changed": 7,
+  "conflict": 2,
+  "missing": 2,
+  "cache_hits": 0,
+  "groups": 4,
+  "inference_ms": 67942,
+  "hashes": {
+    "queue.csv": "aa44dbd51cae048f00657dbfa2042a69c257d439bec6ddd7271b9a9787304b9b",
+    "review.html": "45a5b8fbb5208c4faeea941b0f04bc369b35ebb026bac83429944878f1280263",
+    "trace.json": "1fda81c10e4e20feb6286d02df8c81b2d31547795ad559ddea847d958867f0e2"
+  }
+}

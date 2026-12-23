@@ -1,0 +1,126 @@
+[
+  {
+    "ticket_id": "S-88",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "SUP-278",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "VN-33",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "T-42",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "G-10",
+    "priority": "P2",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "customer_email",
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "R-2",
+    "priority": "P2",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "W-15",
+    "priority": "P2",
+    "category": "incomplete",
+    "conflict": false,
+    "missing": [
+      "account_tier",
+      "description"
+    ]
+  },
+  {
+    "ticket_id": "W-19",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "F-97",
+    "priority": "P3",
+    "category": "account-admin",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "V-46",
+    "priority": "P2",
+    "category": "bug",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "M-12",
+    "priority": "P3",
+    "category": "compliance",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "S-12",
+    "priority": "P2",
+    "category": "auth-security",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "BK-1",
+    "priority": "P1",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "L-901",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "QR-8",
+    "priority": "P2",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "B-5",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": false,
+    "missing": []
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "ticket_id": "AUD-3000",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3023",
+    "priority": "P1",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "AUD-3046",
+    "priority": "P2",
+    "category": "auth-security",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3069",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3092",
+    "priority": "P2",
+    "category": "bug",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3115",
+    "priority": "P1",
+    "category": "auth-security",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3138",
+    "priority": "P3",
+    "category": "account-admin",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3161",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3184",
+    "priority": "P2",
+    "category": "billing",
+    "conflict": false,
+    "missing": [
+      "customer_email",
+      "order_id"
+    ]
+  },
+  {
+    "ticket_id": "AUD-3207",
+    "priority": "P2",
+    "category": "billing",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3230",
+    "priority": "P3",
+    "category": "compliance",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3253",
+    "priority": "P1",
+    "category": "outage",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3276",
+    "priority": "P3",
+    "category": "feature-request",
+    "conflict": true,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3299",
+    "priority": "P2",
+    "category": "incomplete",
+    "conflict": false,
+    "missing": [
+      "description"
+    ]
+  },
+  {
+    "ticket_id": "AUD-3322",
+    "priority": "P2",
+    "category": "auth-security",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3345",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3368",
+    "priority": "P3",
+    "category": "account-admin",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3391",
+    "priority": "P2",
+    "category": "bug",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3414",
+    "priority": "P3",
+    "category": "how-to",
+    "conflict": false,
+    "missing": []
+  },
+  {
+    "ticket_id": "AUD-3437",
+    "priority": "P3",
+    "category": "compliance",
+    "conflict": false,
+    "missing": []
+  }
+]
